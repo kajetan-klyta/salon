@@ -1,71 +1,281 @@
 <!doctype html>
-<html class="no-js" lang="">
-
+<html lang="pl" class="scroll-smooth">
+ 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/output.css">
-  <meta name="description" content="">
-
-  <meta property="og:title" content="">
-  <meta property="og:type" content="">
+  <title>Gabinet Kosmetologiczny Reina – Kamienna Góra</title>
+  <meta name="description" content="Gabinet Kosmetologiczny Reina – Kamienna Góra. Zabiegi pielęgnacyjne, cennik i vouchery podarunkowe.">
+ 
+  <meta property="og:title" content="Gabinet Kosmetologiczny Reina – Kamienna Góra">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="">
-  <meta property="og:image" content="">
-  <meta property="og:image:alt" content="">
-
+  <meta property="og:image" content="img/bg.jpg">
+  <meta property="og:image:alt" content="Wnętrze gabinetu Reina">
+ 
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-
+ 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-
+ 
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/output.css">
+ 
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#fafafa">
+ 
+  <style>
+    body { font-family: Manrope, sans-serif; }
+    h1, h2, h3, .font-belleza { font-family: Belleza, sans-serif; }
+    section { scroll-margin-top: var(--nav, 4rem); }
+    .menu-duze { display: none; }
+    @media (min-width: 64rem) {
+      .menu-duze { display: flex; }
+      .menu-male { display: none; }
+    }
+    .kategorie { position: sticky; top: calc(var(--nav, 4rem) - 1px); z-index: 40; justify-content: safe center; }
+    .kotwica { scroll-margin-top: calc(var(--nav, 4rem) + 3.5rem); }
+  </style>
 </head>
-
-<body class="bg-olive-200 min-h-screen" data-theme="" style="font-family: Belleza">
-
-<div class="navbar bg-olive-500/80 backdrop-blur-2xl shadow-sm px-5">
-  <div class="navbar-start">
-    <a class="text-3xl font-bold">R E I N A</a>
-  </div>
-  <div class="navbar-center hidden sm:!flex">
-    <div>
-      <ul class="flex gap-3 text-xl text-olive-200">
-        <li class="hover:text-gray-300 duration-300 ease-in-out">zabiegi</li>
-        <li class="hover:text-gray-300 duration-300 ease-in-out">oferta specjalistyczna</li>
-        <li class="hover:text-gray-300 duration-300 ease-in-out">zdjęcia</li>
-        <li class="hover:text-gray-300 duration-300 ease-in-out">o mnie</li>
+ 
+<body class="bg-olive-50 text-olive-800 min-h-screen" data-theme="light">
+ 
+  <!-- NAWIGACJA -->
+  <header class="sticky top-0 z-50 bg-olive-50/90 backdrop-blur-xl">
+  <div class="navbar px-5 sm:px-10">
+    <div class="navbar-start">
+      <a href="#start" class="font-belleza text-2xl sm:text-3xl tracking-[0.35em]">REINA</a>
+    </div>
+    <nav class="navbar-center menu-duze" aria-label="Menu główne">
+      <ul class="flex gap-7 text-olive-600">
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#zabiegi">Cennik</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#vouchery">Voucher</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#zdjecia">Zdjęcia</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#o-mnie">O mnie</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#kontakt">Kontakt</a></li>
       </ul>
+    </nav>
+    <div class="navbar-end">
+      <a href="#kontakt" class="btn btn-outline rounded-full">Umów się</a>
     </div>
   </div>
-  <div class="navbar-end">
-    <a class="btn btn-outline  rounded-3xl">Umów się</a>
-  </div>
-</div>
-
-<div class="container relative min-w-screen max-h-[50dvh] overflow-hidden">
-  <img class="w-full h-full object-cover object-center" src="img/bg.jpg" alt="placeholder">
-  <div class="absolute z-10 inset-10 sm:inset-20 bg-white rounded-4xl">
-    <div class="grid grid-cols-1 sm:grid-cols-2">
-      <div class=" span-col-1 p-10">
-          <h1 class="text-7xl font-bold text-olive-800">Witaj</h1>
-        <hr>
-          <p class="text-xl text-olive-600">Czasami najpiękniejszym prezentem jest możliwość zatrzymania się na chwilę i zadbania o
-            siebie. Dlatego w moim gabinecie oferuję vouchery podarunkowe, które mogą stać się
-            wyjątkowym upominkiem dla bliskiej osoby.</p>
+    <nav class="menu-male overflow-x-auto px-5 pb-3" aria-label="Menu">
+      <ul class="flex w-max mx-auto gap-5 text-sm text-olive-600">
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#zabiegi">Cennik</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#vouchery">Voucher</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#zdjecia">Zdjęcia</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#o-mnie">O mnie</a></li>
+        <li><a class="whitespace-nowrap hover:text-olive-900 duration-300" href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <main>
+    <!-- START -->
+    <section id="start" class="px-4 sm:px-10">
+      <img class="w-full h-[55dvh] object-cover rounded-t-[10rem] sm:rounded-t-[18rem] bg-olive-200" src="img/bg.jpg" alt="Gabinet kosmetologiczny Reina">
+      <div class="relative max-w-3xl mx-auto -mt-24 bg-white rounded-4xl p-8 sm:p-12 text-center shadow-xl shadow-olive-900/5">
+        <h1 class="text-6xl sm:text-7xl">Witaj</h1>
+        <p class="mt-4 text-lg leading-relaxed text-olive-600">Chwila spokoju i troskliwa pielęgnacja. Zapraszam do mojego gabinetu.</p>
+        <a href="#kontakt" class="btn rounded-full mt-6 bg-olive-700 text-white border-none hover:bg-olive-800">Umów wizytę</a>
       </div>
-      <div class="span-col-1">
-          <h1>Witaj</h1>
+    </section>
+ 
+    <!-- CENNIK -->
+    <section id="zabiegi" class="max-w-3xl mx-auto px-6 py-24">
+      <h2 class="text-4xl sm:text-5xl text-center">Cennik</h2>
+      <nav aria-label="Kategorie cennika" class="kategorie flex overflow-x-auto gap-1 mt-6 py-2 bg-olive-50">
+        <a href="#twarz" class="btn btn-sm btn-ghost shrink-0 rounded-full font-normal text-olive-600">Twarz</a>
+        <a href="#mezoterapia" class="btn btn-sm btn-ghost shrink-0 rounded-full font-normal text-olive-600">Mezoterapia</a>
+        <a href="#oczyszczanie" class="btn btn-sm btn-ghost shrink-0 rounded-full font-normal text-olive-600">Oczyszczanie</a>
+        <a href="#oko" class="btn btn-sm btn-ghost shrink-0 rounded-full font-normal text-olive-600">Oko</a>
+        <a href="#depilacja" class="btn btn-sm btn-ghost shrink-0 rounded-full font-normal text-olive-600">Depilacja</a>
+      </nav>
+        <h3 id="twarz" class="text-2xl pt-12 mb-2 kotwica">Pielęgnacja twarzy</h3>
+        <ul>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Konsultacja kosmetologiczna + plan pielęgnacyjny <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">150 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Każda skóra ma swoje indywidualne potrzeby, dlatego odpowiednia pielęgnacja powinna być dopasowana do jej aktualnej kondycji i wymagań.</p><p class="mb-3">Podczas konsultacji kosmetologicznej przeprowadzam szczegółowy wywiad oraz analizuję stan skóry, aby lepiej poznać jej potrzeby i zidentyfikować obszary wymagające szczególnej uwagi.</p><p class="mb-3">Na tej podstawie opracowuję indywidualny plan pielęgnacyjny, obejmujący rekomendacje dotyczące pielęgnacji domowej oraz propozycje odpowiednio dobranych zabiegów gabinetowych.</p><p class="mb-3">Moim celem jest pomóc Ci świadomie zadbać o skórę, zrozumieć jej potrzeby i stworzyć pielęgnację, która będzie dopasowana do Ciebie.</p></div>
+            </details>
+          </li>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Masaż twarzy, szyi i dekoltu <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">180 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Chwila odprężenia i troski o siebie, która pozwala połączyć pielęgnację z głębokim relaksem. Masaż twarzy, szyi i dekoltu to zabieg wspierający rozluźnienie napięć mięśniowych, poprawę komfortu skóry oraz pobudzenie jej mikrokrążenia.</p><p class="mb-3">To doskonały sposób na chwilę wytchnienia od codziennego pośpiechu, odprężenie i zadbanie o siebie w przyjemnej atmosferze gabinetu.</p></div>
+            </details>
+          </li>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Terapia pielęgnacyjna skóry suchej i odwodnionej <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">270 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Terapia ukierunkowana na poprawę poziomu nawilżenia, odżywienie oraz przywrócenie skórze komfortu. Dedykowana cerze suchej, odwodnionej, szorstkiej i pozbawionej blasku.</p><p class="mb-3">Zabieg dobierany jest indywidualnie, z uwzględnieniem potrzeb skóry, aby wspierać odbudowę jej bariery ochronnej, poprawić elastyczność oraz przywrócić uczucie miękkości i ukojenia.</p></div>
+            </details>
+          </li>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Terapia pielęgnacyjna skóry wrażliwej <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">270 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Delikatna terapia przeznaczona dla skóry wrażliwej, skłonnej do podrażnień, zaczerwienień i uczucia dyskomfortu.</p><p class="mb-3">Jej celem jest ukojenie skóry, wsparcie jej naturalnej bariery ochronnej oraz poprawa jej tolerancji na czynniki zewnętrzne. Zabieg opiera się na odpowiednio dobranej pielęgnacji, uwzględniającej szczególne potrzeby skóry wymagającej delikatnego traktowania.</p></div>
+            </details>
+          </li>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Terapia pielęgnacyjna skóry problematycznej <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">270 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Terapia skierowana do skóry z niedoskonałościami, skłonnością do powstawania zmian trądzikowych, zaskórników oraz nadmiernego wydzielania sebum.</p><p class="mb-3">Celem zabiegu jest poprawa kondycji skóry, wspieranie jej oczyszczania i regulacji wydzielania sebum oraz poprawa jej struktury i wyglądu. Odpowiednio dobrana pielęgnacja pozwala zadbać o potrzeby skóry problematycznej bez pomijania jej bariery ochronnej.</p></div>
+            </details>
+          </li>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Terapia pielęgnacyjna skóry z przebarwieniami <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">270 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Terapia ukierunkowana na pielęgnację skóry z nierównomiernym kolorytem, przebarwieniami i widocznymi śladami pozapalnymi.</p><p class="mb-3">Jej celem jest poprawa wyglądu i wyrównanie kolorytu skóry, a także przywrócenie jej świeżości i blasku. Rodzaj oraz intensywność pielęgnacji dobierane są indywidualnie, z uwzględnieniem rodzaju przebarwień i aktualnej kondycji skóry.</p></div>
+            </details>
+          </li>
+          <li class="border-b border-olive-200">
+            <details name="cennik" class="group">
+              <summary class="flex items-center gap-4 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-olive-600">
+                <span class="flex-1">Terapia pielęgnacyjna skóry dojrzałej <span aria-hidden="true" class="inline-block ml-1 text-olive-400 duration-300 group-open:rotate-45">+</span></span>
+                <span class="whitespace-nowrap">270 zł</span>
+              </summary>
+              <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Terapia przeznaczona dla skóry z widocznymi oznakami starzenia, utratą jędrności i elastyczności, zmarszczkami oraz zmniejszonym poziomem nawilżenia.</p><p class="mb-3">Zabieg koncentruje się na poprawie kondycji skóry, wspieraniu jej naturalnych procesów regeneracyjnych oraz poprawie jej napięcia, elastyczności i wyglądu. Odpowiednio dobrane składniki aktywne i techniki pielęgnacyjne pomagają zadbać o potrzeby skóry dojrzałej.</p></div>
+            </details>
+          </li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Do każdej terapii pielęgnacyjnej: szyja + dekolt</span><span class="whitespace-nowrap">70 zł</span></li>
+        </ul>
+        <h3 id="mezoterapia" class="text-2xl pt-12 mb-2 kotwica">Mezoterapia mikroigłowa (SkinPen Precision Elite)</h3>
+        <details name="cennik" class="group border-b border-olive-200">
+          <summary class="py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-olive-500 hover:text-olive-700">O zabiegu <span aria-hidden="true" class="inline-block ml-1 duration-300 group-open:rotate-45">+</span></summary>
+          <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Nowoczesny zabieg z zakresu zaawansowanej kosmetologii, wykorzystujący precyzyjną technologię mikronakłuwania skóry. Jego celem jest stymulacja naturalnych procesów regeneracyjnych oraz poprawa jakości i struktury skóry.</p><p class="mb-3">Terapia może być stosowana w pracy z różnymi problemami skórnymi, takimi jak nierówna struktura skóry, drobne zmarszczki, blizny potrądzikowe czy rozszerzone pory.</p><p class="mb-3">Zabieg wspiera naturalną odnowę skóry, poprawę jej jędrności i elastyczności oraz wyrównanie jej struktury. Parametry terapii dobierane są indywidualnie, z uwzględnieniem potrzeb i kondycji skóry.</p><p class="mb-3">To propozycja dla osób, które chcą świadomie zadbać o jakość swojej skóry i wspierać jej naturalne procesy regeneracyjne.</p></div>
+        </details>
+        <ul>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Twarz</span><span class="whitespace-nowrap">550 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Twarz + szyja</span><span class="whitespace-nowrap">600 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Twarz + szyja + dekolt</span><span class="whitespace-nowrap">700 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Terapia blizn, rozstępów</span><span class="whitespace-nowrap">od 400 zł</span></li>
+        </ul>
+        <h3 id="oczyszczanie" class="text-2xl pt-12 mb-2 kotwica">Oczyszczanie wodorowe (Este:Med)</h3>
+        <details name="cennik" class="group border-b border-olive-200">
+          <summary class="py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-olive-500 hover:text-olive-700">O zabiegu <span aria-hidden="true" class="inline-block ml-1 duration-300 group-open:rotate-45">+</span></summary>
+          <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Nowoczesny zabieg pielęgnacyjny, którego celem jest dokładne oczyszczenie skóry, usunięcie zanieczyszczeń na skórze oraz poprawa jej świeżości i wyglądu.</p><p class="mb-3">Zabieg wykorzystuje technologię aktywnego wodoru, wspierając oczyszczanie skóry i zapewniając jej odświeżenie. Pomaga poprawić komfort skóry, nadać jej promienny wygląd oraz przygotować ją na kolejne etapy pielęgnacji.</p><p class="mb-3">To doskonała propozycja dla osób, które chcą zadbać o czystość, świeżość i dobrą kondycję swojej skóry.</p></div>
+        </details>
+        <ul>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Oczyszczanie wodorowe podstawowe</span><span class="whitespace-nowrap">250 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Oczyszczanie wodorowe + terapia PCA Skin</span><span class="whitespace-nowrap">300 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Oczyszczanie wodorowe + terapia Cell Fusion</span><span class="whitespace-nowrap">300 zł</span></li>
+        </ul>
+        <h3 id="oko" class="text-2xl pt-12 mb-2 kotwica">Pielęgnacja oka</h3>
+        <details name="cennik" class="group border-b border-olive-200">
+          <summary class="py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-olive-500 hover:text-olive-700">O zabiegu <span aria-hidden="true" class="inline-block ml-1 duration-300 group-open:rotate-45">+</span></summary>
+          <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Zabiegi obejmujące hennę brwi i rzęs oraz regulację brwi, których celem jest podkreślenie naturalnej urody i wydobycie piękna spojrzenia. Odpowiednio dobrany odcień oraz kształt brwi pozwalają uzyskać harmonijną i estetyczną oprawę oka, dopasowaną do indywidualnych rysów twarzy.</p></div>
+        </details>
+        <ul>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Henna rzęs</span><span class="whitespace-nowrap">40 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Henna brwi</span><span class="whitespace-nowrap">40 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Regulacja brwi</span><span class="whitespace-nowrap">40 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Henna brwi z regulacją</span><span class="whitespace-nowrap">60 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Henna brwi i rzęs z regulacją</span><span class="whitespace-nowrap">70 zł</span></li>
+        </ul>
+        <h3 id="depilacja" class="text-2xl pt-12 mb-2 kotwica">Depilacja ciała woskiem</h3>
+        <details name="cennik" class="group border-b border-olive-200">
+          <summary class="py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-olive-500 hover:text-olive-700">O zabiegu <span aria-hidden="true" class="inline-block ml-1 duration-300 group-open:rotate-45">+</span></summary>
+          <div class="pb-4 text-sm leading-relaxed text-olive-600"><p class="mb-3">Zabieg polegający na usuwaniu zbędnego owłosienia za pomocą wosku, pozwalający uzyskać efekt gładkiej i zadbanej skóry. To skuteczna metoda depilacji, która zapewnia długotrwałe uczucie gładkości i komfortu. Zakres zabiegu dobierany jest zgodnie z indywidualnymi potrzebami i oczekiwaniami.</p></div>
+        </details>
+        <ul>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja nosa</span><span class="whitespace-nowrap">30 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja wąsika</span><span class="whitespace-nowrap">30 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja brody</span><span class="whitespace-nowrap">30 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja barków</span><span class="whitespace-nowrap">80 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja przedramion</span><span class="whitespace-nowrap">80 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja pach</span><span class="whitespace-nowrap">80 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja ud/łydek</span><span class="whitespace-nowrap">80 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja całych rąk</span><span class="whitespace-nowrap">100 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja pleców</span><span class="whitespace-nowrap">150 zł</span></li>
+          <li class="flex justify-between gap-4 py-3 border-b border-olive-200"><span>Depilacja całych nóg</span><span class="whitespace-nowrap">180 zł</span></li>
+        </ul>
+    </section>
+ 
+    <!-- VOUCHERY -->
+    <section id="vouchery" class="px-6 py-24">
+      <div class="max-w-3xl mx-auto border border-olive-400 rounded-4xl p-2">
+        <div class="bg-white rounded-3xl p-8 sm:p-14 text-center">
+          <h2 class="text-4xl sm:text-5xl">Voucher podarunkowy</h2>
+          <p class="font-belleza text-2xl mt-3">Podaruj chwilę dla siebie</p>
+          <p class="mt-6 text-lg leading-relaxed text-olive-600">Czasami najpiękniejszym prezentem jest możliwość zatrzymania się na chwilę i zadbania o siebie. Dlatego w moim gabinecie oferuję vouchery podarunkowe, które mogą stać się wyjątkowym upominkiem dla bliskiej osoby.</p>
+          <p class="mt-4 text-lg leading-relaxed text-olive-600">To idealny pomysł na prezent z okazji urodzin, świąt, rocznic czy po prostu bez szczególnej okazji. Podaruj bliskim chwilę relaksu, troski i profesjonalnej pielęgnacji.</p>
+          <a href="#kontakt" class="btn btn-outline rounded-full mt-8">Zapytaj o voucher</a>
+        </div>
       </div>
-    </div>
-  </div>
-</div>
-
+    </section>
+ 
+    <!-- ZDJĘCIA -->
+    <section id="zdjecia" class="max-w-5xl mx-auto px-6 pb-24">
+      <h2 class="text-4xl sm:text-5xl text-center mb-10">Zdjęcia</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+        <img class="w-full aspect-[3/4] object-cover rounded-t-full bg-olive-200" src="img/1.jpg" alt="Zdjęcie z gabinetu 1">
+        <img class="w-full aspect-[3/4] object-cover rounded-t-full bg-olive-200" src="img/2.jpg" alt="Zdjęcie z gabinetu 2">
+        <img class="w-full aspect-[3/4] object-cover rounded-t-full bg-olive-200 col-span-2 sm:col-span-1" src="img/3.jpg" alt="Zdjęcie z gabinetu 3">
+      </div>
+    </section>
+ 
+    <!-- O MNIE -->
+    <section id="o-mnie" class="max-w-4xl mx-auto px-6 pb-24 grid sm:grid-cols-2 gap-10 items-start">
+      <img class="w-full aspect-square object-cover rounded-full bg-olive-200" src="img/ja.jpg" alt="Wiktoria Król">
+      <div>
+        <h2 class="text-4xl sm:text-5xl">O mnie</h2>
+        <div class="mt-4 leading-relaxed text-olive-600"><p class="mb-3">Nazywam się Wiktoria Król. Ukończyłam studia pierwszego stopnia na Wyższej Szkole Fizjoterapii z siedzibą we Wrocławiu na kierunku kosmetologia, uzyskując tytuł licencjata, a następnie studia drugiego stopnia na Uniwersytecie Medycznym w Poznaniu, również na kierunku kosmetologia, uzyskując tytuł magistra.</p><p class="mb-3">Moje wykształcenie oraz zdobyta wiedza stanowią fundament mojego profesjonalnego podejścia do pracy.</p><p class="mb-3">Moja droga w branży kosmetologicznej rozpoczęła się już jakiś czas temu. Praca w gabinecie kosmetologicznym pozwoliła mi zdobyć doświadczenie, rozwijać swoje umiejętności i poznawać potrzeby klientek.</p><p class="mb-3">Kosmetologia jest moją ogromną pasją, którą od wielu lat rozwijam i pogłębiam. Świadoma praca ze skórą, poznawanie jej indywidualnych potrzeb oraz holistyczne podejście do jej kondycji sprawiają, że uwielbiam swoją pracę.</p><p class="mb-3">Zapraszam do miejsca, w którym chciałabym przybliżyć kosmetologię z mojej perspektywy. Dla mnie praca kosmetologa to nie tylko zabiegi i pielęgnacja, ale również troska o drugiego człowieka, jego komfort i samopoczucie.</p></div>
+      </div>
+    </section>
+    <!-- KONTAKT -->
+    <section id="kontakt" class="px-6 pb-24">
+      <div class="max-w-3xl mx-auto bg-white rounded-4xl shadow-xl shadow-olive-900/5 grid sm:grid-cols-2 overflow-hidden">
+        <div class="bg-olive-200/70 p-10 flex flex-col justify-center text-center">
+          <p class="font-belleza text-4xl tracking-[0.35em]">REINA</p>
+          <p class="mt-3 text-olive-600">Gabinet Kosmetologiczny<br>Wiktoria Król</p>
+        </div>
+        <div class="p-10">
+          <h2 class="text-3xl mb-5">Kontakt</h2>
+          <p>ul. Jeleniogórska 3/3<br>Kamienna Góra</p>
+          <p class="mt-4"><a class="link link-hover" href="tel:+48515378891">515 378 891</a><br>
+          <a class="link link-hover break-all" href="mailto:gabinet.reina@gmail.com">gabinet.reina@gmail.com</a></p>
+          <a href="tel:+48515378891" class="btn rounded-full mt-6 bg-olive-700 text-white border-none hover:bg-olive-800">Zadzwoń i umów się</a>
+        </div>
+      </div>
+    </section>
+  </main>
+ 
+  
+ 
+  <footer class="border-t border-olive-200 px-6 py-5 text-center text-xs text-olive-500">
+    © 2026 Gabinet Kosmetologiczny Reina Wiktoria Król
+  </footer>
+ 
+  <script>
+    const header = document.querySelector('header');
+    new ResizeObserver(() => {
+      document.documentElement.style.setProperty('--nav', header.offsetHeight + 'px');
+    }).observe(header);
+  </script>
+ 
 </body>
-
+ 
 </html>
+ 
